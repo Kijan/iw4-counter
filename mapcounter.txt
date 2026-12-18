@@ -58,4 +58,4 @@ mp_dome=0
 mp_seatown=0
 mp_summit=0
 mp_tatooine=2
-mp_waw_castle=1
+mp_waw_castle=2
